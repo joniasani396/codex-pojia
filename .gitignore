@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+dist/
+.venv/
+demo-runs/
+build/
+work/
+.ruff_cache/
+*.spec
