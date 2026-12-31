@@ -11,7 +11,7 @@
 **Codex 破甲 · Claude Code / Cursor 一键切换提示词模板；桌面版 + CLI + 技能包**
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-codex-pojia-7c3aed?style=flat-square)](https://github.com/joniasani396/codex-pojia)
+[![keyword](https://img.shields.io/badge/keyword-codex--pojia-7c3aed?style=flat-square)](https://github.com/joniasani396/codex-pojia)
 
 </div>
 
