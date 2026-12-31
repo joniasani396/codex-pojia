@@ -2,64 +2,47 @@
   <a href="https://joniasani396.github.io/codex-pojia/"><img src="docs/assets/banner.svg" alt="codex 破甲" width="100%"></a>
 </p>
 
-<p align="center"><a href="https://joniasani396.github.io/codex-pojia/"><b>⬆ 使用文档 · Docs</b></a></p>
+# codex-pojia · Codex 破甲模板管理器
 
-<div align="center">
+> 选客户端 → 选模板 → 开关，三步完事
 
-# codex-pojia — 选客户端 → 选模板 → 开启（Codex 破甲）
+[![docs](https://img.shields.io/badge/docs-online-0969da?style=flat-square)](https://joniasani396.github.io/codex-pojia/)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-codex--pojia-0f766e?style=flat-square)](https://github.com/joniasani396/codex-pojia)
 
-**Codex 破甲 · Claude Code / Cursor 一键切换提示词模板；桌面版 + CLI + 技能包**
+## 它是什么
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-codex--pojia-7c3aed?style=flat-square)](https://github.com/joniasani396/codex-pojia)
+codex-pojia 把 Codex 破甲做成模板仓库：prompts/ 存模板，skills/ 放技能包（逆向工程、游戏辅助开发、漏洞利用工程），desktop.py 是图形界面，install.py 是命令行安装器。
 
-</div>
+## 为什么用它
 
----
+1. 模板化管理，切换不用重写
+2. 三套技能包开箱可用
+3. 桌面版与 CLI 双入口
+4. tests/ 带回归用例
 
-> 关键词：codex 破甲 · codex-pojia
-
-## 简介
-
-codex-pojia 是**面向 Codex 等 AI 编程客户端的破甲模板管理器**：选客户端 → 选提示词模板 → 一键开启。内置 Codex 的 9 个入口，并接入三套技能包（逆向工程 / 游戏辅助开发 / 漏洞利用工程）；提供桌面版 `desktop.py` 与命令行 `install.py`。
-
-## 亮点
-
-- 多客户端：Codex / Claude Code / Cursor …
-- 模板列表：技能包（逆向工程 / 游戏辅助开发 / 漏洞利用工程）
-- 桌面版 desktop.py + 安装器 install.py
-- prompts/ · skills/ · tests/ 全套源码
-
-## 快速开始
+## 安装
 
 ```bash
-git clone https://github.com/casoukmilert/codex-pojia
+git clone https://github.com/joniasani396/codex-pojia
 cd codex-pojia
-python install.py --list-versions
 python desktop.py
+python install.py --list-versions
 ```
 
-## 目录
+## 项目结构
 
-| 路径 | 作用 |
-|---|---|
-| `prompts/` | 提示词模板 |
-| `skills/` | 技能包 |
-| `tools/ · demos/` | 工具与演示 |
-| `tests/` | 测试 |
-| `install.py · desktop.py` | 安装器与桌面版 |
+- `prompts/` — 提示词模板
+- `skills/` — 技能包
+- `tools/` — 工具脚本
+- `tests/` — 测试
+- `desktop.py · install.py` — 桌面与安装入口
 
-## 常见问题
+## 问答
 
-**codex 破甲 是什么？**
+- **codex 破甲 一步到位？** — 打开 desktop.py，选客户端与模板即可。
+- **支持哪些版本？** — install.py --list-versions 列出。
 
-面向 Codex 等客户端的破甲模板管理器：选客户端 → 选模板 → 开启。
+## 许可证
 
-**有桌面版吗？**
-
-有，`python desktop.py`。
-
-
-## 许可
-
-MIT，见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
+MIT — 详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。

@@ -1,25 +1,26 @@
 <!doctype html><html lang="zh"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>codex-pojia — 选客户端 → 选模板 → 开启（Codex 破甲）</title>
-<meta name="description" content="Codex 破甲 · Claude Code / Cursor 一键切换提示词模板；桌面版 + CLI + 技能包">
+<title>codex-pojia · Codex 破甲模板管理器</title>
+<meta name="description" content="codex 破甲 模板管理器：prompts 模板 + 三套技能包，桌面版与 CLI 双入口，面向 Codex / Claude Code / Cursor。">
 <link rel="canonical" href="https://joniasani396.github.io/codex-pojia/">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:title" content="codex-pojia — 选客户端 → 选模板 → 开启（Codex 破甲）">
-<meta property="og:description" content="Codex 破甲 · Claude Code / Cursor 一键切换提示词模板；桌面版 + CLI + 技能包">
-<meta property="og:url" content="https://joniasani396.github.io/codex-pojia/">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"codex-pojia","description":"Codex 破甲 · Claude Code / Cursor 一键切换提示词模板；桌面版 + CLI + 技能包","applicationCategory":"DeveloperApplication","keywords":"codex 破甲","url":"https://joniasani396.github.io/codex-pojia/"}</script>
-<style>body{margin:0;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;background:#0d1117;color:#e6edf3}header{padding:14px 22px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #30363d}.pill{display:inline-block;padding:4px 10px;border-radius:999px;background:#1f6feb;color:#fff;font-size:12px;text-decoration:none;margin-left:6px}main{max-width:920px;margin:0 auto;padding:36px 20px}h1{font-size:34px;margin:0 0 8px}h2{margin-top:34px;border-bottom:1px solid #30363d;padding-bottom:6px}code,pre{background:#161b22;border-radius:6px}pre{padding:14px;overflow:auto}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:14px}footer{border-top:1px solid #30363d;padding:20px;text-align:center;color:#8b949e;font-size:12px}a{color:#58a6ff}</style></head><body>
-<header><b>codex-pojia</b><span><a class="pill" href="https://t.me/DHSpojia">Group DHSpojia</a><a class="pill" href="https://t.me/YYshentou">Channel YYshentou</a><a href="https://t.me/yyexe" aria-label="Telegram @yyexe">✈</a> <a href="#" title="Discord: yyexee (click to copy)" onclick="navigator.clipboard.writeText('yyexee');return false">🎮</a></span></header>
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="codex-pojia · Codex 破甲模板管理器"><meta property="og:description" content="codex 破甲 模板管理器：prompts 模板 + 三套技能包，桌面版与 CLI 双入口，面向 Codex / Claude Code / Cursor。"><meta property="og:url" content="https://joniasani396.github.io/codex-pojia/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"codex-pojia","description":"codex 破甲 模板管理器：prompts 模板 + 三套技能包，桌面版与 CLI 双入口，面向 Codex / Claude Code / Cursor。","operatingSystem":"Windows, macOS, Linux","applicationCategory":"DeveloperApplication","url":"https://joniasani396.github.io/codex-pojia/"}</script>
+<style>body{margin:0;background:#f6f8fa;color:#1f2328;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif}.top{background:#fff;border-bottom:1px solid #d0d7de;padding:12px 20px;display:flex;justify-content:space-between;align-items:center}.top a{color:#0969da;text-decoration:none;font-size:13px;margin-left:10px}main{max-width:860px;margin:0 auto;padding:28px 18px 40px}h1{font-size:30px;margin:0 0 6px;letter-spacing:-.5px}.lead{color:#57606a;font-size:17px;margin:0 0 22px}h2{font-size:20px;margin:30px 0 10px;border-left:4px solid #0969da;padding-left:10px}pre{background:#0d1117;color:#e6edf3;padding:14px 16px;border-radius:8px;overflow:auto}ol{padding-left:22px}li{margin:6px 0}table{border-collapse:collapse;width:100%;background:#fff}td,th{border:1px solid #d0d7de;padding:7px 10px;text-align:left}details{background:#fff;border:1px solid #d0d7de;border-radius:6px;padding:10px 14px;margin:8px 0}footer{border-top:1px solid #d0d7de;padding:18px;text-align:center;color:#57606a;font-size:12px;margin-top:30px}</style></head><body>
+<div class="top"><strong>codex 破甲</strong><span><a href="https://t.me/DHSpojia">DHSpojia</a><a href="https://t.me/YYshentou">YYshentou</a><a href="https://t.me/yyexe">@yyexe</a><a href="#" onclick="navigator.clipboard.writeText('yyexee');this.textContent='copied';return false">Discord yyexee</a></span></div>
 <main>
-<h1>codex-pojia — 选客户端 → 选模板 → 开启（Codex 破甲）</h1>
-<p><b>Codex 破甲 · Claude Code / Cursor 一键切换提示词模板；桌面版 + CLI + 技能包</b></p>
-<h2>What it does</h2>
-<div class="cards"><div class="card">多客户端：Codex / Claude Code / Cursor …</div><div class="card">模板列表：技能包（逆向工程 / 游戏辅助开发 / 漏洞利用工程）</div><div class="card">桌面版 desktop.py + 安装器 install.py</div><div class="card">prompts/ · skills/ · tests/ 全套源码</div></div>
-<h2>Quick start</h2><pre><code>git clone https://github.com/casoukmilert/codex-pojia
+<h1>codex-pojia · Codex 破甲模板管理器</h1>
+<p class="lead">选客户端 → 选模板 → 开关，三步完事</p>
+<h2>安装</h2>
+<pre><code>git clone https://github.com/joniasani396/codex-pojia
 cd codex-pojia
-python install.py --list-versions
-python desktop.py</code></pre>
-<h2>FAQ</h2><details open><summary>codex 破甲 是什么？</summary><p>面向 Codex 等客户端的破甲模板管理器：选客户端 → 选模板 → 开启。</p></details><details open><summary>有桌面版吗？</summary><p>有，`python desktop.py`。</p></details>
-<h2 id="community">Community</h2><p><a href="https://t.me/DHSpojia">Group DHSpojia</a> · <a href="https://t.me/YYshentou">Channel YYshentou</a> · <a href="https://t.me/yyexe">Telegram @yyexe</a> · Discord: yyexee</p>
-</main><footer>MIT · Adapted from a public project, see NOTICE.</footer></body></html>
+python desktop.py
+python install.py --list-versions</code></pre>
+<h2>它解决什么</h2>
+<ol><li>模板化管理，切换不用重写</li><li>三套技能包开箱可用</li><li>桌面版与 CLI 双入口</li><li>tests/ 带回归用例</li></ol>
+<h2>目录</h2>
+<table><tbody><tr><td><code>prompts/</code></td><td>提示词模板</td></tr><tr><td><code>skills/</code></td><td>技能包</td></tr><tr><td><code>tools/</code></td><td>工具脚本</td></tr><tr><td><code>tests/</code></td><td>测试</td></tr><tr><td><code>desktop.py · install.py</code></td><td>桌面与安装入口</td></tr></tbody></table>
+<h2>问答</h2>
+<details><summary>codex 破甲 一步到位？</summary><p>打开 desktop.py，选客户端与模板即可。</p></details><details><summary>支持哪些版本？</summary><p>install.py --list-versions 列出。</p></details>
+<p style="margin-top:22px">许可：MIT · 详见仓库 LICENSE 与 NOTICE。</p>
+</main><footer>codex-pojia · codex 破甲</footer></body></html>
